@@ -1,0 +1,31 @@
+## Interface: 30300
+## Title: |cffd4a017Wargames|r Buscador de Bandas
+## Notes: Lee los anuncios de banda del chat, te dice si encajas, avisa, sigue tus solicitudes y publica tu banda en la Red Wargames. /bb
+## Notes-esES: Lee los anuncios de banda del chat, te dice si encajas, avisa, sigue tus solicitudes y publica tu banda en la Red Wargames. /bb
+## Notes-esMX: Lee los anuncios de banda del chat, te dice si encajas, avisa, sigue tus solicitudes y publica tu banda en la Red Wargames. /bb
+## Author: Don Arequipa - Líder de la Comunidad Wargames
+## X-Dedicatoria: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## X-Ideas: RaidBrowser (Act/Horsebreed); código, lector e interfaz propios
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+## X-Copyright: Copyright (c) 2026 Don Arequipa - Líder de la Comunidad Wargames
+## Version: 1.2.0
+## IconTexture: Interface\AddOns\WargamesBuscadorBandas\Media\Logo
+## SavedVariables: WargamesBuscadorDB
+## SavedVariablesPerCharacter: WargamesBuscadorPJ
+## OptionalDeps: WargamesSuite, GearScoreLite, GearScore, PathwatchRaidTools, LibSharedMedia-3.0
+
+Canal.lua
+Letra.lua
+Core.lua
+Data\Bandas.lua
+Motor\Lector.lua
+Motor\Perfil.lua
+Motor\Anuncios.lua
+Motor\Red.lua
+Motor\Alertas.lua
+UI\Kit.lua
+UI\Ventana.lua
+UI\Bandas.lua
+UI\Paginas.lua
+UI\Cartel.lua
+UI\Minimapa.lua
