@@ -146,7 +146,7 @@ B:On("ADDON_LOADED", function(name)
 	WargamesBuscadorDB = Merge(WargamesBuscadorDB or {}, B.DEFAULTS)
 	WargamesBuscadorPJ = Merge(WargamesBuscadorPJ or {}, B.PJ_DEFAULTS)
 	B.db, B.pj = WargamesBuscadorDB, WargamesBuscadorPJ
-	if ns.Letra then ns.Letra:Init(function() return B.db.letra end) end
+	if ns.Letra then ns.Letra.hayBarras = true; ns.Letra:Init(function() return B.db.letra end) end
 	for _, fn in ipairs(alCargar) do fn() end
 end)
 B:On("PLAYER_LOGIN", function()

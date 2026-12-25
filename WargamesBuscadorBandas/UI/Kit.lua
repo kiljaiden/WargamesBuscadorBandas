@@ -285,6 +285,7 @@ function K.Barra(p, h, col)
 	f:SetHeight(h or 4)
 	f.fondo = K.Tex(f, "BACKGROUND", C.panel2); f.fondo:SetAllPoints()
 	f.v = K.Tex(f, "ARTWORK", col or C.oro); f.v:SetPoint("TOPLEFT"); f.v:SetPoint("BOTTOMLEFT")
+	if ns.Letra and ns.Letra.Barra then ns.Letra:Barra(f.v) end
 	function f:Valor(x, c)
 		x = math.max(0, math.min(1, x or 0))
 		self.v:SetWidth(math.max(0.01, self:GetWidth() * x))

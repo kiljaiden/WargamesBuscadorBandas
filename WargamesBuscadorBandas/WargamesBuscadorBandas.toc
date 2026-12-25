@@ -8,7 +8,7 @@
 ## X-Ideas: RaidBrowser (Act/Horsebreed); código, lector e interfaz propios
 ## X-License: Todos los derechos reservados (ver LICENCIA.txt)
 ## X-Copyright: Copyright (c) 2026 Don Arequipa - Líder de la Comunidad Wargames
-## Version: 1.2.0
+## Version: 1.2.1
 ## IconTexture: Interface\AddOns\WargamesBuscadorBandas\Media\Logo
 ## SavedVariables: WargamesBuscadorDB
 ## SavedVariablesPerCharacter: WargamesBuscadorPJ
