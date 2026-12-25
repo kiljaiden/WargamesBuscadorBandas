@@ -11,6 +11,10 @@ Lee todos los canales por ti y convierte los anuncios de banda en una lista clar
 > [!NOTE]
 > **[Descargar la versión 1.2.0](https://github.com/kiljaiden/WargamesBuscadorBandas/releases/latest)**
 
+<p align="center">
+  <img src="captura.png" alt="Wargames Buscador de Bandas en el juego" width="900">
+</p>
+
 ## Funciones
 
 ### Lector de anuncios
